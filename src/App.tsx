@@ -96,7 +96,19 @@ if (typeof weather.main !== "undefined") {
             <div className="weather">{weather.weather[0].main}</div>
           </div>
         </div>
-        ) : ('')}
+        ) : (
+          <div>
+            <div className="location-box">
+              <div className="date">{dateBuilder(new Date())}</div>
+            </div>
+            <div className="weather-box">
+              <div className="temp">
+                No Results
+              </div>
+              <div className="weather">Please enter a valid City name.</div>
+            </div>
+          </div>
+        )}
       </main>
     </div>
   )
